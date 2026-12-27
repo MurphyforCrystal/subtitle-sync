@@ -1,5 +1,7 @@
 <p align="center"><a href="https://projectexia.com/?utm_source=github&utm_medium=listing&utm_campaign=home&utm_content=subtitle-sync"><img src="assets/header.png" alt="Subtitle Sync"></a></p>
 
+<p align="center">Automatically sync SRT, WebVTT and ASS subtitles with a video</p>
+
 <p align="center">
   <a href="https://projectexia.com/?utm_source=github&utm_medium=listing&utm_campaign=home&utm_content=subtitle-sync#download"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/get-exia-dark.svg"><img src="assets/get-exia-light.svg" height="56" alt="Get Exia"></picture></a>
   <a href="https://projectexia.com/?utm_source=github&utm_medium=listing&utm_campaign=home&utm_content=subtitle-sync"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/website-dark.svg"><img src="assets/website-light.svg" height="56" alt="Website"></picture></a>
