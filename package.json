@@ -1,0 +1,14 @@
+{
+  "name": "subtitle-sync",
+  "version": "1.0.0",
+  "description": "Automatically sync SRT, WebVTT and ASS subtitles with a video",
+  "type": "module",
+  "bin": { "subtitle-sync": "bin/subtitle-sync.js" },
+  "exports": "./src/index.js",
+  "files": ["src", "bin"],
+  "engines": { "node": ">=18" },
+  "keywords": ["subtitles", "subtitle-sync", "srt", "vtt", "ass", "sync", "voice-activity-detection", "silero-vad", "ffmpeg"],
+  "homepage": "https://projectexia.com/",
+  "repository": { "type": "git", "url": "git+https://github.com/tronschell/subtitle-sync.git" },
+  "license": "MIT"
+}
